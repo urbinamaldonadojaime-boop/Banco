@@ -15,4 +15,3 @@ retirar y consultar saldo e historial. **Todos los datos son ficticios.**
 | `banco/` | Interfaz, reglas, acceso a datos y modelos |
 | `inicializar_bd.py` | Crea la base de datos y sus tablas |
 | `datos_demo.py` | Clientes ficticios opcionales |
-| `tests/` | Pruebas automáticas |
