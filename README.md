@@ -1,7 +1,7 @@
 # Sistema bancario de escritorio
 
 Aplicación en Python con Tkinter y SQLite para abrir cuentas, depositar,
-retirar y consultar saldo e historial. **Todos los datos son ficticios.**
+retirar y consultar saldo e historial.
 
 - [Instalación y ejecución desde cero](docs/INSTALACION.md)
 - [Manual de usuario](docs/MANUAL_DE_USUARIO.md)
