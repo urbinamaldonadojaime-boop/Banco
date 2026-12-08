@@ -7,7 +7,6 @@
 5. Cree la base de datos: `python inicializar_bd.py`
 6. (Opcional) Cargue clientes ficticios: `python datos_demo.py`
 7. Ejecute la aplicación: `python main.py`
-8. Ejecute las pruebas: `python -m unittest -v`
 
 En Mac o Linux use `python3`. En Linux, si falta Tkinter: `sudo apt install python3-tk`.
 
