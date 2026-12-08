@@ -1,7 +1,7 @@
 # Evidencia de pruebas
 
 ## 1. Pruebas automáticas (reglas y base de datos, sin la ventana)
-Ejecutadas el 2026-12-08 con Python 3.13.18 en Linux.
+Ejecutadas el 2026-12-08 con Python 3.13.18.
 
 Escenario mínimo (`python -m tests.test_pruebas_minimas`):
 
