@@ -1,7 +1,6 @@
 # Evidencia de pruebas
 
 ## Pruebas manuales en la aplicación
-Complete la columna "Obtenido" y guarde cada captura en esta carpeta con el nombre indicado.
 
 | # | Acción | Esperado | Obtenido | Captura |
 |---|---|---|---|---|
